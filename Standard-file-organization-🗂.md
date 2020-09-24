@@ -7,7 +7,6 @@ The goal is to standardize the file organization in a project. In order to keep 
 ```
 ROOT
 ├─ README.md
-├─ Design
 ├─ Sources
    ├─ Application
      ├─ AppDelegate
@@ -48,24 +47,6 @@ It is nice to provide developers an overview of the whole project.
 </details>
 
 This `README.md` file is optional.
-
-## Design
-
-This folder contains components that are related to design/feature and shared among the projects.
-
-<details>
-<summary>For example:</summary>
-<pre>
-├─ Design 
-   ├─ Tab bar controller
-   ├─ Navigation controller
-   ├─ View controller
-   ├─ Barcode generator
-   ├─ ...
-</pre>
-</details>
-
-**Note:** Those components should be moved to `NimbleExtension` if they are commonly used. Then you can completely remove `Design` folder and use `Pods` only.
 
 ## Sources
 
