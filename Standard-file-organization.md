@@ -34,12 +34,17 @@ ROOT
 
 `README.md` file is supposed to be the first file that is opened when opening the project.
 
-It is nice to provide developers an overview of the whole project. For example:
+It is nice to provide developers an overview of the whole project. 
 
+<details>
+<summary>For example:</summary>
+<pre>
 - What we do
 - What is the main feature of the project
 - How to set up the project
 - ...
+</pre>
+</details>
 
 This `README.md` file is optional.
 
