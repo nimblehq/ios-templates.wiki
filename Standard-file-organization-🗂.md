@@ -1,7 +1,8 @@
-# Goal
+# Goal 🏆
+
 The goal is to standardize the file organization in a project. In order to keep all projects in alignment, please arrange the folder structure similar to the following organization.
 
-# Standard file organization
+# Standard file organization 🗂
 
 ```
 ROOT
