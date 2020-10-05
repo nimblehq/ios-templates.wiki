@@ -7,6 +7,8 @@ Included in this document:
 - Terminologies and topics related to project configurations
 - Define basic targets, schemes, build settings options, etc for a project
 
+# Content 🧰
+
 ## Targets
 
 A target specifies a product to build, such as an iOS, watchOS, or macOS app. 
@@ -63,11 +65,11 @@ Initially, there are 2 basic configurations for a project generated automaticall
 
 But these configurations are not enough for our development.
 
-[image:35CEAA1D-76D2-41B3-9C12-C023DDA2DC5A-1195-00000269B179A065/Screen Shot 2020-10-02 at 10.35.25.png]
+![img](/images/project-config/default-build-configurations.png)
 
 To add/remove these Build Configuration, configure Project’s Configuration
 
-[image:3DDE3D42-A83B-4482-B906-A99E8F482991-1195-000002C81983DD65/Screen Shot 2020-10-02 at 10.41.42.png]
+![img](/images/project-config/default-configurations.png)
 
 ### What should we add for Configurations?
 
@@ -89,6 +91,8 @@ Notes:
 It is nice to have different flags to distinguish each configuration from the others.
 
 Xcode provides a build setting named `Active Compilation Conditions` for passing conditional compilation flags to the Swift compiler.
+
+![img](images/project-config/default-custom-flags.png)
 
 ### Which flag should we add?
 
@@ -136,9 +140,6 @@ Example: By using these flag, we can add some utilities which help us debugging 
 #endif
 ```
 
-[image:382B5D13-2CD7-4AA4-AD0B-3DF20C3CEE2D-1195-000003232D32E81E/Screen Shot 2020-10-02 at 10.48.43.png]
-
-
 ## About *.xcconfig files
 
 A Configuration Settings File also known as a build configuration file or xcconfig file, is a plain text file that defines and overrides the build settings for a particular build configuration of a project or target. 
@@ -163,7 +164,7 @@ The dSYM files store the debug symbols for your app. Then services (like Crashly
 Go to Build Setting → Debug Information Format, you can see that by default the release builds store the debug symbols with a dSYM file. 
 A benefit of using the dSYM is reducing the binary size. You can read more about it in the technical note [TN2151](https://developer.apple.com/library/archive/technotes/tn2151/_index.html).
 
-[image:5A24B51C-5246-45D2-B1BE-AD581C0A55AC-1195-0000033B77E3D079/Screen Shot 2020-10-02 at 10.50.28.png]
+![img](images/project-config/default-dsym.png)
 
 We should include the dSYM file for Beta and Production only.
 
