@@ -186,7 +186,7 @@ We should enable build with bitcode for Production only.
   - ~Dev Production~
   - Production
 
-# Where to go from here
+# Where to go from here 🚥
 
 Some topics should be concerned to make a better project configuration:
 
