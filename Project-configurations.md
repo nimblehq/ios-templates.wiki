@@ -65,7 +65,7 @@ Initially, there are 2 basic configurations for a project generated automaticall
 
 But these configurations are not enough for our development.
 
-![img](/images/project-config/default-build-configurations.png)
+![img](https://github.com/nimblehq/ios-templates/blob/develop/images/project-config/default-build-configurations.png?raw=true)
 
 To add/remove these Build Configuration, configure Project’s Configuration
 
