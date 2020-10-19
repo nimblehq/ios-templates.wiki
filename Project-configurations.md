@@ -69,7 +69,7 @@ But these configurations are not enough for our development.
 
 To add/remove these Build Configuration, configure Project’s Configuration
 
-![img](/images/project-config/default-configurations.png)
+![img](https://github.com/nimblehq/ios-templates/blob/develop/images/project-config/default-configurations.png?raw=true)
 
 ### What should we add for Configurations?
 
@@ -92,7 +92,7 @@ It is nice to have different flags to distinguish each configuration from the ot
 
 Xcode provides a build setting named `Active Compilation Conditions` for passing conditional compilation flags to the Swift compiler.
 
-![img](images/project-config/default-custom-flags.png)
+![img](https://github.com/nimblehq/ios-templates/blob/develop/images/project-config/default-custom-flags.png?raw=true)
 
 ### Which flag should we add?
 
@@ -164,27 +164,31 @@ The dSYM files store the debug symbols for your app. Then services (like Crashly
 Go to Build Setting → Debug Information Format, you can see that by default the release builds store the debug symbols with a dSYM file. 
 A benefit of using the dSYM is reducing the binary size. You can read more about it in the technical note [TN2151](https://developer.apple.com/library/archive/technotes/tn2151/_index.html).
 
-![img](images/project-config/default-dsym.png)
+![img](https://github.com/nimblehq/ios-templates/blob/develop/images/project-config/default-dsym.png?raw=true)
 
 We should include the dSYM file for Beta and Production only.
 
-  - ~Dev Staging~
-  - Staging
-  - ~Dev UAT~
-  - UAT
-  - ~Dev Production~
-  - Production
+| | Included dSYM |
+|---|---|
+| Dev UAT |  |
+| UAT | x |
+| Dev Staging |  |
+| Staging | x |
+| Dev Production |  |
+| Production | x |
 
 ## Enable Bitcode
 
 We should enable build with bitcode for Production only.
 
-  - ~Dev Staging~
-  - ~Staging~
-  - ~Dev UAT~
-  - ~UAT~
-  - ~Dev Production~
-  - Production
+| | Enable Bitcode |
+|---|---|
+| Dev UAT |  |
+| UAT |  |
+| Dev Staging |  |
+| Staging |  |
+| Dev Production |  |
+| Production | x |
 
 # Where to go from here 🚥
 
