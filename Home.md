@@ -1,1 +1,3 @@
-Welcome to the ios-templates wiki!
+# Nimble iOS Templates
+
+Our optimized iOS template used in our projects using Xcode Templates.
