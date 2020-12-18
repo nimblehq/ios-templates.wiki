@@ -30,9 +30,9 @@ A scheme is a collection of settings that specify the **targets** to build for a
 The recommended schemes that we should have in a project:
 
 - ProjectName
-- ProjectNameStaging
-- ProjectNameSIT (optional)
-- ProjectNameUAT
+- ProjectName Staging
+- ProjectName SIT (optional)
+- ProjectName UAT
 
 Note: In the following parts, we will skip SIT scheme.
 
@@ -40,8 +40,8 @@ Note: In the following parts, we will skip SIT scheme.
 
 SIT and UAT are two different testing levels of application testing.
 
-- SIT (System Integration Testing) is responsible for testing the interfaces between the components and interactions to various parts of the systems like hardware, software (operating system and file system) and interfaces among systems.
-- UAT (User Acceptance Testing) is a validation testing performed from the end user  where user requirements and business-related processes are checked to find whether the system can be accepted or not.
+- SIT (System Integration Testing) is responsible for testing the interfaces between the components and interactions to various parts of the systems like hardware, software (operating system and file system), and interfaces among systems.
+- UAT (User Acceptance Testing) is a validation testing performed from the end-user where user requirements and business-related processes are checked to find whether the system can be accepted or not.
 
 The differences between SIT and UAT will be described in the following comparison chart:
 |  | SIT | UAT |
