@@ -4,3 +4,4 @@
 **Technical document**
 * [[Standard File Organization]]
 * [[Project Configurations]]
+* [[Why having project's dependencies]]
