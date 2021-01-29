@@ -1,3 +1,12 @@
+# Goal 🏆
+Quickly create a code snippet that usually used when coding
+
+# Usage
+- After, install it through `bash install.sh`, then
+
+![](https://media.giphy.com/media/GNOLSTuA807trkSiZa/giphy.gif)
+
+# Available Code Snippets
 ### Common
 #### Create `context` closure
 Completion: `ucon`
