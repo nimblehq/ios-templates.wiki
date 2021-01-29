@@ -7,7 +7,7 @@ After, install it through `bash install.sh`, then simply typing follow a `comple
 ![](https://media.giphy.com/media/GNOLSTuA807trkSiZa/giphy.gif)
 
 # Available Code Snippets
-### Common
+## Common
 #### Create `context` closure
 Completion: `ucon`
 ```swift
@@ -26,7 +26,7 @@ it(<#T##description: String##String#>) {
 }
 ```
 
-### Router
+## Router
 #### Create `it` closure which present a view controller
 Completion: `itpresent`
 ```swift
@@ -44,7 +44,7 @@ it("pushes to <#module#> view") {
 }
 ```
 
-### Presenter
+## Presenter
 #### Create `it` closure which call an object
 Completion: `itcall`
 ```swift
@@ -53,7 +53,7 @@ it("calls <#object#> to <#do#>") {
 }
 ```
 
-### Interactor
+## Interactor
 #### Create `it` closure which triggers output
 Completion: `itcall`
 ```swift
@@ -62,7 +62,7 @@ it("calls output to trigger <#func#>") {
 }
 ```
 
-### Swiftlint
+## Swiftlint
 #### Create swiftlint disable statement
 Completion: `slhdiable`
 ```swift
