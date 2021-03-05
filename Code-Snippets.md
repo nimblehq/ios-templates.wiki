@@ -2,7 +2,7 @@
 Quickly create a code snippet that usually used when coding
 
 # Usage
-After, install it through `bash install.sh`, then simply typing follow a `completion` in your editor
+After installing it through `bash install.sh`, then simply typing follows a `completion` in your editor
 
 ![](https://media.giphy.com/media/GNOLSTuA807trkSiZa/giphy.gif)
 
