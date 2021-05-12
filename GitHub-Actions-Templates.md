@@ -31,11 +31,15 @@ cp -r /resources/CICD/fastlane /fastlane
 
 3. Create folder `.github/workflows` at the root of the project
 
-```mkdir .github/workflows```
+```
+mkdir .github/workflows
+```
 
 4. Copy `deploy_AppStore.yml` inside `/resources/CICD/GithubActions` to `.github/workflows`.
 
-```cp -r /resources/CICD/GithubActions /.github/workflows```
+```
+cp -r /resources/CICD/GithubActions /.github/workflows
+```
 
 5. Modify the files with project's values:
 - fastlane/Matchfile
