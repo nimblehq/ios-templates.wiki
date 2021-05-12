@@ -24,7 +24,7 @@ Out of the box, the template contains the following workflows:
 
 ```
 mkdir fastlane
-cp -r /resources/CICD/fastlane /fastlane
+cp -r /resources/CICD/fastlane {new project}/fastlane
 ```
 
 2. Clone https://github.com/nimblehq/ios-fastlane/tree/master/fastlane to inside `fastlane` folder in the new project.
@@ -32,13 +32,13 @@ cp -r /resources/CICD/fastlane /fastlane
 3. Create folder `.github/workflows` at the root of the project
 
 ```
-mkdir .github/workflows
+mkdir {new project}/.github/workflows
 ```
 
 4. Copy `deploy_AppStore.yml` inside `/resources/CICD/GithubActions` to `.github/workflows`.
 
 ```
-cp -r /resources/CICD/GithubActions /.github/workflows
+cp -r /resources/CICD/GithubActions {new project}/.github/workflows
 ```
 
 5. Modify the files with project's values:
