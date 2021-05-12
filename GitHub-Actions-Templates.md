@@ -65,3 +65,5 @@ ROOT
 ├─ ...
 ```
 6. Provide SECRETS noted in `yml` file in [Github Project's Setting](https://docs.github.com/en/actions/reference/encrypted-secrets)
+
+[App Store API Key](https://docs.fastlane.tools/app-store-connect-api/)
