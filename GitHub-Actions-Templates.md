@@ -1,0 +1,34 @@
+# GitHub Actions Templates
+
+Use GitHub Actions template to start a new project with GitHub Actions as the CICD tool. 
+
+Out of the box, the template contains the following workflows:
+
+deploy_firebase:
+
+- Static code linter,
+- Match,
+- Unit tests,
+- UI tests,
+- Deploy to Firebase Distribution
+
+deploy_AppStore:
+
+- Static code linter,
+- Match,
+- Unit tests,
+- UI tests,
+- Deploy to iTunes Connect
+
+## Install
+
+1. Copy `fastlane` folder in `/resouces/CICD` to the new project 
+`cp -r /resources/CICD/fastlane {new project root}`
+2. Clone https://github.com/nimblehq/ios-fastlane/tree/master/fastlane to inside `fastlane` folder in the new project.
+3. Create folder `.github/workflows` at the root of the project
+`mkdir .github/workflows`
+4. Copy `deploy_AppStore.yml` inside `/resources/CICD/GithubActions` to `.github/workflows`.
+`cp -r /resources/CICD/GithubActions /.github/workflows`
+5. Modify the files with project's values:
+- fastlane/Matchfile
+- fastlane/Constants/Constants.rb
