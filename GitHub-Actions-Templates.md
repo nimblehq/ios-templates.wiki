@@ -44,3 +44,23 @@ cp -r /resources/CICD/GithubActions {new project}/.github/workflows
 5. Modify the files with project's values:
 - fastlane/Matchfile
 - fastlane/Constants/Constants.rb
+
+Final project folder structure:
+```
+ROOT
+├─ TheBestApp.xcworkspace
+├─ fastlane
+   ├─ Appfile
+   ├─ Fastfile
+   ├─ Matchfile
+   ├─ Pluginfile
+   ├─ Constants
+      ├─ Constants.rb
+   ├─ Managers
+      ├─ BuildManager.rb
+      ├─ ...
+├─ .github
+   ├─ workflows
+      ├─ deploy_appStore.yml
+├─ ...
+```
