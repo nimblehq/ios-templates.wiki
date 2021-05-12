@@ -22,9 +22,13 @@ Out of the box, the template contains the following workflows:
 
 1. Copy `fastlane` folder in `/resouces/CICD` to the new project 
 
-```cp -r /resources/CICD/fastlane {new project root}```
+```
+mkdir fastlane
+cp -r /resources/CICD/fastlane /fastlane
+```
 
 2. Clone https://github.com/nimblehq/ios-fastlane/tree/master/fastlane to inside `fastlane` folder in the new project.
+
 3. Create folder `.github/workflows` at the root of the project
 
 ```mkdir .github/workflows```
