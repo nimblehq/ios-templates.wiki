@@ -64,3 +64,4 @@ ROOT
       ├─ deploy_appStore.yml
 ├─ ...
 ```
+6. Provide SECRETS noted in `yml` file in [Github Project's Setting](https://docs.github.com/en/actions/reference/encrypted-secrets)
