@@ -2,7 +2,7 @@ Use GitHub Actions template to start a new project with GitHub Actions as the CI
 
 Out of the box, the template contains the following workflows:
 
-deploy_firebase:
+### deploy_firebase
 
 - Static code linter,
 - Match,
@@ -10,7 +10,7 @@ deploy_firebase:
 - UI tests,
 - Deploy to Firebase Distribution
 
-deploy_AppStore:
+### deploy_AppStore
 
 - Static code linter,
 - Match,
