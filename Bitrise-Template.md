@@ -41,6 +41,7 @@ _Depend on which workflow, the value of those variables may different from other
 ## Installation
 1. Copy `bitrise.yml` in `/resouces/CICD/Bitrise` to the root folder of the new project.
 2. Make sure the option where the `bitrise.yml` locate is set to `Store in app repository`.
+>![](https://github.com/nimblehq/ios-templates/blob/feature/101-Bitrise-template/resources/images/CICD/bitrise-file-location.png)
 3. Provide all the required variables and secrets.
 > Final project folder structure:
 
