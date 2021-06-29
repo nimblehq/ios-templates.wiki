@@ -1,5 +1,5 @@
 ## Workflows and Steps
-Out of the box the Bitrise Template have following workflows and steps:
+Out of the box the Bitrise Template has the following workflows and steps:
 
 | validate | deploy_uat | deploy_staging | deploy_appstore |
 | --- | --- | --- | --- |
@@ -24,9 +24,9 @@ Out of the box the Bitrise Template have following workflows and steps:
 * MATCH_REPO_URL (e.g., git@github.com/nimblehq/fastlane-match.git).
 * INFO_PLIST_PATH (e.g., ./ExampleApp/Info.plist).
 ### Workflow Evironment Variables
-All of four workflows have it own following variables: 
+All four workflows have their own following variables: 
 * BUNDLE_ID (e.g., com.nimblehq.exampleApp)
-* BITRISE_SCHEME: Your build scheme in Xcode (e.g., ExampleApp UAT, ExampleApp Staging or ExampleApp)
+* BITRISE_SCHEME: Your build scheme in Xcode (e.g., ExampleApp UAT, ExampleApp Staging, or ExampleApp)
 
 _Depend on which workflow, the value of those variables may different from other workflows._
 ### Secrets
@@ -34,6 +34,10 @@ _Depend on which workflow, the value of those variables may different from other
 * APPLE_PASSWORD
 * APPLE_APP_SPECIFIC_PASSWORD
 * MATCH_PASSWORD
-* FASTLANE_PASSWORD
-* FIREBASE_APP_ID
-* FIREBASE_CI_TOKEN
+* FIREBASE_APP_ID 
+> _You will find it in your Firebase app's Project Settings > General tab._
+* FIREBASE_CI_TOKEN 
+> _Please follow the instructions in this [link](https://firebase.google.com/docs/cli) to get your Firebase CI Token._
+## Installation
+1. Copy `bitrise.yml` in `/resouces/CICD/Bitrise` to the root folder of the new project.
+2. Make sure the option where the `bitrise.yml` locate is set to `Store in app repository`.
