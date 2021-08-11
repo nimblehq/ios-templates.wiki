@@ -1,88 +1,150 @@
-# Goal 🏆
-
-The goal is to standardize the file organization in a project. In order to keep all projects in alignment, please arrange the folder structure similar to the following organization.
-
-# Standard file organization 🗂
+# Standard File Organization
 
 ```
-ROOT
-├─ README.md
-├─ Sources
-   ├─ Application
-     ├─ AppDelegate
-     ├─ Constants
-     ├─ Entitlements
-     ├─ Localizations
-     ├─ Resources
-   ├─ Extensions
-   ├─ Models
-   ├─ Modules
-   ├─ Protocols
-   ├─ Services
-      ├─ Network
-      ├─ ...
-   ├─ Utilities
-      ├─ Logger
-      ├─ ...
-   ├─ Views
-├─ Tests
-   ├─ Unit Tests
-   ├─ UI Tests
+.
+├── README.md
+├── [Application Name]
+│   ├── Configurations
+│   │   ├── Plists
+│   │   └── XCConfigs
+│   ├── Resources
+│   │   ├── Assets
+│   │   ├── Languages
+│   │   └── LaunchScreen
+│   └── Sources
+│       ├── Application
+│       │   ├── AppDelegate.swift
+│       │   ├── Application.swift
+│       │   └── SceneDelegate.swift
+│       ├── Constants
+│       │   ├── Constants+API.swift
+│       │   └── Constants.swift
+│       ├── Data
+│       │   ├── Keychain
+│       │   │   ├── Keychain.swift
+│       │   │   ├── KeychainKey.swift
+│       │   │   └── Models
+│       │   ├── NetworkAPI
+│       │   │   ├── AuthenticatedNetworkAPI.swift
+│       │   │   ├── NetworkAPI.swift
+│       │   │   ├── Core
+│       │   │   ├── Interceptors
+│       │   │   ├── Models
+│       │   │   └── RequestConfigurations
+│       │   └── Repositories
+│       │       ├── RepositoryProvider.swift
+│       │       ├── Authentication
+│       │       └── User
+│       ├── Domain
+│       │   ├── Entities
+│       │   │   ├── User.swift
+│       │   │   └── Token.swift
+│       │   ├── Interfaces
+│       │   │   └── Repositories
+│       │   └── UseCases
+│       │       ├── UseCaseProvider.swift
+│       │       ├── Authentication
+│       │       └── User
+│       ├── Presentation
+│       │   ├── Modules
+│       │   │   ├── Home
+│       │   │   └── Login
+│       │   ├── Navigator
+│       │   │   ├── Navigator+Scene.swift
+│       │   │   ├── Navigator+Transition.swift
+│       │   │   └── Navigator.swift
+│       │   └── Views
+│       │       ├── Button
+│       │       ├── CollectionView
+│       │       ├── TextField
+│       │       └── Transition
+│       └── Supports
+│           ├── Builder
+│           │   └── Builder.swift
+│           ├── Extensions
+│           │   ├── Foundation
+│           │   ├── Rx
+│           │   └── UIKit
+│           └── Helpers
+│               ├── Rx
+│               ├── Typealias
+│               └── UIKit
+├── [Application Name]Tests
+│   ├── Configurations
+│   │   └── Info.plist
+│   ├── Resources
+│   └── Sources
+│       ├── Dummy
+│       │   ├── Data
+│       │   │   └── Models
+│       │   ├── Domain
+│       │   │   └── Entities
+│       │   └── Modules
+│       │       └── Home
+│       ├── Mocks
+│       │   ├── NetworkAPIMock.swift
+│       │   └── Sourcery
+│       │       ├── AutoMockable.generated.swift
+│       │       └── HomeViewModelProtocolMock+Equatable.swift
+│       ├── Specs
+│       │   ├── Data
+│       │   │   └── Repositories
+│       │   ├── Domain
+│       │   │   └── UseCases
+│       │   ├── Presentation
+│       │   │   ├── Modules
+│       │   │   └── Navigator
+│       │   └── Supports
+│       │       └── Extensions
+│       └── Utilities
+│           ├── Data+Decode.swift
+│           ├── String+Data.swift
+│           └── TestError.swift
+└── [Application Name]UITests
+    ├── Configurations
+    │   └── Info.plist
+    ├── Resources
+    └── Sources
+        ├── AccessibilityIdentifiers
+        │   ├── Login
+        │   └── Home
+        ├── Flows
+        │   ├── Login
+        │   └── Home
+        ├── Screens
+        │   ├── Login
+        │   └── Home
+        ├── Specs
+        │   ├── Login
+        │   └── Home
+        └── Utilities
+            ├── Data+Decode.swift
+            ├── String+Data.swift
+            └── TestError.swift
 ```
 
-## README.md
+## **README.md**
 
-`README.md` file is supposed to be the first file that is opened when opening the project.
+`README.md` file is supposed to be the first file that is opened when opening the project.
 
-It is nice to provide developers an overview of the whole project. 
+It is nice to provide developers an overview of the whole project, for example:
 
-<details>
-<summary>For example:</summary>
-<pre>
-- What we do
-- What is the main feature of the project
-- How to set up the project
-- ...
-</pre>
-</details>
+- What is the main feature of the project?
+- How to set up the project?
+- What are project configurations?
 
-This `README.md` file is optional.
+## [Application Name]
 
-## Sources
+This folder contains the main sources of the project. There are 3 sub-folders:
 
-This folder contains the main source code of the project.
+- Configurations: This folder contains only project configurations files, for example, `info.plist`, `.xconfig`.
+- Resources: This folder contains only `resources` files, for example `.plist`, `.json`, `.tff` (fonts), `.storyboard`, `.strings`, `.der` (SSL certificates)
+- Sources: This folder contains only `.swift` file.
 
-## Tests
+## [Application Name]**Tests**
 
-This folder contains the testing code of the project.
+This folder contains the unit testing and integration testing of the main project.
 
-There are two main types of testing: 
+## [Application Name]UITests
 
-- Unit Testing 
-- UI Testing.
-
-**Note:** In terms of the detailed implementation inside `Unit Tests` and `UI Tests` folders, you can define a specific way for your project. In this wiki, we just generalize the top lever folder structure.
-
-<details>
-<summary> For example: I create subfolders to test for `Modules`, `Services`, etc. as same as what I have in `Sources` folder. </summary>
-<pre>
-├─ Tests
-   ├─ Unit Tests
-      ├─ Modules
-      ├─ Services
-      ├─ ...
-</pre>
-</details>
-
-<details>
-<summary> For example: I try to split the testing flow and the test usecases into `Testing flow` and `Testing usecases` folder. </summary>
-<pre>
-├─ Tests
-   ├─ UI Tests
-      ├─ Testing flows
-      ├─ Testing usecases
-      ├─ ...
-</pre>
-</details>
-
-# Where to go from here 🚥
+This folder contains the UI testing of the main project.
