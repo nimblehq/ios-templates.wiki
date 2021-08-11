@@ -1,11 +1,9 @@
 ## Requirements
 
-Xcode 12+
+Xcode 12.5+
 
 ## Usage
 
-Add Nimble's templates by placing them in the folder ~/Library/Developer/Xcode/Templates/ by running this script
+1. Press the `Use this template` button in this repository or create a new repository and use `nimblehq/ios-templates` as a repository template.
+2. Setup the project [WIP]
 
-```sh
-$ bash install.sh
-```
