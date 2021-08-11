@@ -1,3 +1,7 @@
+## Project Structure
+
+To keep all current and upcoming iOS projects aligned, we standardize an iOS project’s file organization by following this below structure:
+
 ```
 .
 ├── README.md
