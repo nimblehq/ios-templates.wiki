@@ -5,4 +5,4 @@
 * [[Standard File Organization]]
 * [[Project Configurations]]
 * [[Project Dependencies]]
-* [[CI/CD]]
+* [[CICD]]
