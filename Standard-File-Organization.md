@@ -5,7 +5,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 ```
 .
 ├── README.md
-├── [Application Name]
+├── {ApplicationName}
 │   ├── Configurations
 │   │   ├── Plists
 │   │   └── XCConfigs
@@ -71,7 +71,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │               ├── Rx
 │               ├── Typealias
 │               └── UIKit
-├── [Application Name]Tests
+├── {ApplicationName}Tests
 │   ├── Configurations
 │   │   └── Info.plist
 │   ├── Resources
@@ -102,7 +102,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │           ├── Data+Decode.swift
 │           ├── String+Data.swift
 │           └── TestError.swift
-└── [Application Name]UITests
+└── {ApplicationName}UITests
     ├── Configurations
     │   └── Info.plist
     ├── Resources
@@ -135,7 +135,7 @@ It is nice to provide developers an overview of the whole project, for example:
 - How to set up the project?
 - What are project configurations?
 
-## [Application Name]
+## {ApplicationName}
 
 This folder contains the main sources of the project. There are 3 sub-folders:
 
@@ -143,10 +143,10 @@ This folder contains the main sources of the project. There are 3 sub-folders:
 - Resources: This folder contains only `resources` files, for example `.plist`, `.json`, `.tff` (fonts), `.storyboard`, `.strings`, `.der` (SSL certificates)
 - Sources: This folder contains only `.swift` file.
 
-## [Application Name]**Tests**
+## {ApplicationName}**Tests**
 
 This folder contains the unit testing and integration testing of the main project.
 
-## [Application Name]UITests
+## {ApplicationName}UITests
 
 This folder contains the UI testing of the main project.
