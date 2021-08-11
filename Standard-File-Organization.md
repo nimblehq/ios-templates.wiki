@@ -1,5 +1,3 @@
-# Standard File Organization
-
 ```
 .
 ├── README.md
