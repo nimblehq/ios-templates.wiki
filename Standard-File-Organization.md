@@ -26,6 +26,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │       │   │   ├── Keychain.swift
 │       │   │   ├── KeychainKey.swift
 │       │   │   └── Models
+│       │   ├── Models
 │       │   ├── NetworkAPI
 │       │   │   ├── AuthenticatedNetworkAPI.swift
 │       │   │   ├── NetworkAPI.swift
@@ -73,7 +74,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │               └── UIKit
 ├── {ProjectName}Tests
 │   ├── Configurations
-│   │   └── Info.plist
+│   │   └── Plists
 │   ├── Resources
 │   └── Sources
 │       ├── Dummy
@@ -104,7 +105,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │           └── TestError.swift
 └── {ProjectName}UITests
     ├── Configurations
-    │   └── Info.plist
+    │   └── Plists
     ├── Resources
     └── Sources
         ├── AccessibilityIdentifiers
@@ -127,9 +128,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 
 ## **README.md**
 
-`README.md` file is supposed to be the first file that is opened when opening the project.
-
-It is nice to provide developers an overview of the whole project, for example:
+`README.md` introduces the overview of the project, for example:
 
 - What is the main feature of the project?
 - How to set up the project?
@@ -137,13 +136,13 @@ It is nice to provide developers an overview of the whole project, for example:
 
 ## {ProjectName}
 
-This folder contains the main sources of the project. There are 3 sub-folders:
+This folder contains the main sources of the project. There are three sub-folders:
 
-- Configurations: This folder contains only project configurations files, for example, `info.plist`, `.xconfig`.
-- Resources: This folder contains only `resources` files, for example `.plist`, `.json`, `.tff` (fonts), `.storyboard`, `.strings`, `.der` (SSL certificates)
-- Sources: This folder contains only `.swift` file.
+- Configurations: This folder contains only project configurations files, such as `Info.plist`, `.xconfig`, `.entitlements`, etc.
+- Resources: This folder contains only `resources` files, such as `.plist`, `.json`, `.tff` (fonts), `.storyboard`, `.strings`, `.der` (SSL certificates), etc.
+- Sources: This folder contains only `.swift` files - the main source code of the project.
 
-## {ProjectName}**Tests**
+## {ProjectName}Tests
 
 This folder contains the unit testing and integration testing of the main project.
 
