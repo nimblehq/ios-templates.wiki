@@ -1,4 +1,4 @@
-# Nimble iOS Templates
+## Nimble iOS Templates
 
 This wiki contains documentation about our optimized iOS template.
 
