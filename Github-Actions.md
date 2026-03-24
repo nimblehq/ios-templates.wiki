@@ -1,66 +1,51 @@
-# Github Actions
+# GitHub Actions
 
-Use the GitHub Actions template to start a new project with GitHub Actions as the CI/CD tool.
+The template currently includes the following workflows in `.github/workflows/`:
 
-Out of the box, the template contains the following workflows:
+- `publish_docs_to_wiki.yml`
+- `test_upload_build_to_firebase.yml`
+- `test_upload_build_to_test_flight.yml`
+- `cleanup_cache.yml`
 
-## Workflows
+## Workflow summary
 
-There are currently 4 workflows:
+### `publish_docs_to_wiki.yml`
 
-- test
-- deploy_firebase
-- deploy_release_firebase
-- deploy_app_store
+- Trigger: push to `main` or `master` when `.github/wiki/**` changes
+- Purpose: publish wiki docs to GitHub Wiki
+- Secret used: `NIMBLE_DEV_TOKEN`
 
-|Task/Workflow           |test                                                                                                                                |deploy_firebase|deploy_release_firebase|deploy_app_store|
-|------------------------|------------------------------------------------------------------------------------------------------------------------------------|---------------|-----------------------|----------------|
-|Trigger                 |merge or push to feature/chore/bug branch                                                                                           |merge or push to develop branch|merge or push to release branch|merge or push to main/ master branch|
-|Lint (async)            |✅                                                                                                                                   |✅              |✅                      |✅               |
-|Test                    |✅                                                                                                                                   |✅              |✅                      |✅               |
-|Deploy                  |❌                                                                                                                                   |Staging build to Firebase|Production build to Firebase|Production build to App Store|
+### `test_upload_build_to_firebase.yml`
 
-## Jobs
+- Trigger: `pull_request`
+- Purpose: generate a sample app from template, set up Firebase test values, sync signing, build, and upload to Firebase
+- Typical secrets:
+  - `SSH_PRIVATE_KEY`
+  - `MATCH_PASS`
+  - `MATCH_REPO`
+  - `FIREBASE_GOOGLE_APPLICATION_CREDENTIALS_BASE64`
+  - `STAGING_FIREBASE_APP_ID`
+  - `TEAM_ID`
 
-### Lint
+### `test_upload_build_to_test_flight.yml`
 
-1. Check out the current version.
-2. Run a SwiftLint on a Linux machine. Show result on pull request's check.
+- Trigger: `workflow_dispatch` (manual)
+- Purpose: generate a sample app, set up App Store test values, sync signing, and upload to App Store/TestFlight flow
+- Typical secrets:
+  - `SSH_PRIVATE_KEY`
+  - `MATCH_REPO`
+  - `MATCH_PASS`
+  - `APPSTORE_CONNECT_API_KEY`
+  - `API_KEY_ID`
+  - `ISSUER_ID`
+  - `TEAM_ID`
 
-### Test
+### `cleanup_cache.yml`
 
-1. Check out the current version.
-2. Install dependencies including Gem, Fastlane, and Cocoapods.
-3. Run Test on staging scheme and show result on pull request's check.
+- Trigger: when pull request is closed
+- Purpose: remove PR-specific GitHub Actions caches
 
-### Deploy
+## Notes
 
-1. Proceed to 4 if this job is running after `Test` job
-2. Check out the current version.
-3. Install dependencies including Gem, Fastlane, and Cocoapods.
-4. Install provisioning profiles and certificates using Fastlane match.
-5. Build archive version of the specified scheme.
-6. Deploy to Firebase Distribution, TestFlight, or App Store.
-
-# Installation
-
-## Environment Secrets
-
-Make sure the following secrets are set up.
-
-|Secret                  |Description                                                                                                                         |test|deploy_firebase|deploy_release_firebase|deploy_app_store                   |
-|------------------------|------------------------------------------------------------------------------------------------------------------------------------|----|---------------|-----------------------|-----------------------------------|
-|SSH_PRIVATE_KEY         |SSH key connected to a user with access to the match repo for check out the match repo.                                             |-   |✅              |✅                      |✅                                  |
-|MATCH_PASS              |Fastlane Match Passphrase for decrypting a match repository.                                                                        |-   |✅              |✅                      |✅                                  |
-|APPSTORE_CONNECT_API_KEY|App Store Connect API https://docs.fastlane.tools/actions/app_store_connect_api_key/ for uploading build to TestFlight or App Store. Should be `base64` encoded.|-   |-              |-                      |✅                                  |
-|FIREBASE_GOOGLE_APPLICATION_CREDENTIALS_BASE64|Google Service Firebase Account https://firebase.google.com/docs/app-distribution/ios/distribute-fastlane#service-acc-fastlane for uploading build to Firebase Distributions and Analytics. Should be `base64` encoded.|-   |✅              |✅                      |✅ For uploading dSYM to Crashlytics|
-
-## Installation
-
-1. Following the setup instruction in `README.md`.
-2. Modify the files with project's values:
-    - fastlane/Matchfile
-    - fastlane/Constants/Constants.rb
-3. Get APPSTORE_CONNECT_API_KEY base64 from AuthKey file (.p8) with `cat AuthKey_ABCDEFGH.p8 | base64`.
-4. Provide SECRETS noted in `yml` file in [Github Project's Setting](https://docs.github.com/en/actions/reference/encrypted-secrets)
-4. Push changes to Github
+- Workflows rely on Fastlane lanes in `fastlane/Fastfile.swift`.
+- Keep workflow docs aligned whenever workflow filenames or triggers change.

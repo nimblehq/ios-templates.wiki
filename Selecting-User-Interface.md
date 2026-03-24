@@ -1,11 +1,18 @@
 ## Selecting User Interface
 
-Current the template supports setup with two user interfaces:
-- UIKit
-- SwiftUI
+The current template is **SwiftUI-only**.
 
-To select a user interface when creating a project pass the argument `--interface [SwiftUI or UIKit]` with the `make` script. 
+## Current behavior
 
-    ```bash
-        swift run --package-path Scripts/Swift/iOSTemplateMaker iOSTemplateMaker make --interface SwiftUI
-    ```
+- UIKit scaffolding has been removed.
+- The generator no longer accepts an `--interface` option.
+- Generated projects always use SwiftUI structure.
+
+## Command example
+
+```bash
+swift run --package-path Scripts/Swift/iOSTemplateMaker iOSTemplateMaker make \
+  --bundle-id-production com.example.app \
+  --bundle-id-staging com.example.app.staging \
+  --project-name YourProjectName
+```

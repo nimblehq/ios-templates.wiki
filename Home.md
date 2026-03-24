@@ -1,5 +1,12 @@
 ## Nimble iOS Templates
 
-This wiki contains documentation about our optimized iOS template.
+This wiki documents the current iOS template generator used by Nimble.
 
-If you want to start with our templates, let's jump into [[Getting Started]].
+The template is:
+
+- SwiftUI-only
+- Swift Package Manager (SPM)-only for app dependencies
+- Tuist-based for project generation
+- Fastlane Swift DSL-based for automation and release
+
+Start here: [[Getting Started]]

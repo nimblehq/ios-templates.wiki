@@ -7,6 +7,8 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 ```
 .
 ├── README.md
+├── AGENTS.md
+├── CLAUDE.md
 ├── Modules/
 │   ├── Data/
 │   │   ├── Sources/
@@ -55,16 +57,14 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
 │       │   ├── Constants+API.swift
 │       │   └── Constants.swift
 │       ├── Presentations/
-│       │   └── Varies by UI Interaface
+│       │   └── SwiftUI
 │       └── Supports/
 │           ├── Builder/
 │           │   └── Builder.swift
 │           ├── Extensions/
-│           │   ├── Foundation
-│           │   └── UIKit
+│           │   └── Foundation
 │           └── Helpers/
-│               ├── Typealias
-│               └── UIKit
+│               └── Typealias
 ├── {ProjectName}Tests/
 │   ├── Configurations/
 │   │   └── Plists
@@ -139,32 +139,7 @@ To keep all current and upcoming iOS projects aligned, we standardize an iOS pro
                 └── ViewId.swift
 ```
 
-### UIKit
-
-```
-.
-└── {ProjectName}
-    └── Sources
-        ├── Application
-        │   ├── AppDelegate.swift
-        │   ├── Application.swift
-        │   └── SceneDelegate.swift
-        └── Presentation
-            ├── Modules
-            │   ├── Home
-            │   └── Login
-            ├── Navigator
-            │   ├── Navigator+Scene.swift
-            │   ├── Navigator+Transition.swift
-            │   └── Navigator.swift
-            └── Views
-            │   ├── Button
-            │   ├── CollectionView
-            │   ├── TextField
-            │   └── Transition
-            └── ViewIds
-                └── ViewId.swift
-```
+> SwiftUI is the only supported interface.
 
 ## README.md
 
