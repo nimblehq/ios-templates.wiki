@@ -1,23 +1,15 @@
 ## Deliverable Configurations
 
-Delivery settings are now managed in Swift files, not Ruby constants.
+The file [DeliverableConstants.rb](https://github.com/nimblehq/ios-templates/blob/develop/fastlane/Constants/DeliverableConstants.rb) contains the settings for build delivery, including:
+- Firebase
+- App Store
 
-## Current source files
+## Use the template
 
-- `fastlane/Constants/Constant.swift`
-- `fastlane/Constants/Secret.swift`
+1. Running the `iOSTemplateMaker` script will ask if the developer wants to configure the `DeliverableConstants` file.
+2. When confirming with the prompt, the template will launch Xcode to modify the `DeliverableConstants` file.
 
-## What is configured there
+## Configure later
 
-- Firebase app IDs and tester groups
-- App Store/TestFlight related values
-- Match/signing defaults
-- Project placeholders (`{PROJECT_NAME}`, bundle IDs)
-
-## Template generator behavior
-
-During setup, the generator may prompt to open `fastlane/Constants/Constant.swift` so developers can fill project-specific values.
-
-## Notes
-
-- `DeliverableConstants.rb` is obsolete and no longer part of the current template flow.
+- Developer can modify the `DeliverableConstants` at any time.
+- Open the file manually at `fastlane/Constants/DeliverableConstants.rb` with any IDE.
